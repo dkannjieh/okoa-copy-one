@@ -1,4 +1,4 @@
-/* Okoa Gifts & Flowers — editorial luxury design system /
+/* Okoa Gifts & Flowers /
 :root{
 --rose:#b1124a;--rose-dark:#790d34;--pink:#ffe8ef;--blush:#f7d9df;
 --cream:#fffaf7;--paper:#fffdfb;--gold:#d4af72;--ink:#292321;--muted:#7b706d;
@@ -181,4 +181,3 @@ h2{font-size:clamp(37px,9vw,52px)}.intro__body p{font-size:12px}
 .floating-whatsapp{right:14px;bottom:14px;padding:11px 13px}.back-top{right:18px;bottom:73px}
 }
 @media(max-width:380px){.hero h1{font-size:46px}.hero__content{left:18px;right:18px}.occasion-card,.occasion-card--large{height:270px}.occasion-card--large{height:340px}.product-card__image{height:205px}.product-card h3{font-size:18px}.gallery-grid{grid-auto-rows:165px}}
-
